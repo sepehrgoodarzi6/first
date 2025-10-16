@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تیم ما | نرم‌افزار حسابداری و انبارداری</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&display=swap');
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Vazirmatn', sans-serif;
+    }
+
+    body {
+      background: #f9fafb;
+      color: #222;
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2563eb, #3b82f6);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: 80px auto;
+      padding: 0 20px;
+    }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .intro h2 {
+      font-size: 2rem;
+      color: #1e3a8a;
+      margin-bottom: 15px;
+    }
+
+    .intro p {
+      color: #555;
+      font-size: 1.1rem;
+    }
+
+    .team {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .member {
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      padding: 30px 20px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .member:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    }
+
+    .member img {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    .member h3 {
+      font-size: 1.2rem;
+      margin-bottom: 6px;
+      color: #1e3a8a;
+    }
+
+    .member span {
+      font-size: 0.95rem;
+      color: #6b7280;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .member p {
+      font-size: 0.95rem;
+      color: #444;
+    }
+
+    .values {
+      margin-top: 100px;
+      text-align: center;
+    }
+
+    .values h2 {
+      color: #1e3a8a;
+      margin-bottom: 25px;
+      font-size: 2rem;
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .value-card {
+      background: white;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease;
+    }
+
+    .value-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .value-card h3 {
+      color: #2563eb;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: #1e3a8a;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      margin-top: 100px;
+    }
+
+    footer p {
+      margin-bottom: 10px;
+    }
+
+    footer a {
+      color: #a5b4fc;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>تیم ما</h1>
+    <p>ما گروهی از طراحان، برنامه‌نویسان و پشتیبان‌های مشتاقیم که با هدف ساده‌سازی مدیریت مالی کسب‌وکارها کنار هم جمع شدیم.</p>
+  </header>
+
+  <section class="intro">
+    <h2>ما چه کسانی هستیم؟</h2>
+    <p>تیم ما متشکل از افرادی با تخصص‌های متنوع در زمینه طراحی تجربه کاربری، توسعه نرم‌افزار، پشتیبانی مشتریان و مدیریت محصول است. باور داریم فناوری باید ساده، قابل‌اعتماد و در خدمت رشد کسب‌وکارهای کوچک باشد.</p>
+  </section>
+
+  <section class="team">
+    <div class="member">
+      <img src="https://via.placeholder.com/110" alt="عضو تیم">
+      <h3>محمد رضایی</h3>
+      <span>مدیر فنی (CTO)</span>
+      <p>توسعه‌دهنده ارشد وب و طراح ساختار نرم‌افزار با بیش از ۸ سال تجربه در سیستم‌های تحت وب.</p>
+    </div>
+
+    <div class="member">
+      <img src="https://via.placeholder.com/110" alt="عضو تیم">
+      <h3>سارا نادری</h3>
+      <span>طراح تجربه کاربری (UX/UI)</span>
+      <p>طراح رابط کاربری با تمرکز بر سادگی و تجربه کاربر، عاشق ساختن محیط‌های نرم‌افزاری کاربردی و دل‌پذیر.</p>
+    </div>
+
+    <div class="member">
+      <img src="https://via.placeholder.com/110" alt="عضو تیم">
+      <h3>احمد قاسمی</h3>
+      <span>مدیر محصول</span>
+      <p>برنامه‌ریز محصول و مسئول ارتباط بین تیم توسعه و نیازهای کاربران، برای خلق تجربه‌ای بهتر و مؤثرتر.</p>
+    </div>
+
+    <div class="member">
+      <img src="https://via.placeholder.com/110" alt="عضو تیم">
+      <h3>نگار موسوی</h3>
+      <span>پشتیبان مشتریان</span>
+      <p>با دقت و حوصله پاسخگوی کاربران است تا هیچ سوال یا مشکلی بی‌پاسخ نماند.</p>
+    </div>
+  </section>
+
+  <section class="values">
+    <h2>ارزش‌های ما</h2>
+    <div class="values-grid">
+      <div class="value-card">
+        <h3>سادگی</h3>
+        <p>ما باور داریم ابزار خوب باید ساده باشد تا همه بتوانند از آن استفاده کنند، بدون پیچیدگی و آموزش طولانی.</p>
+      </div>
+
+      <div class="value-card">
+        <h3>اعتماد و امنیت</h3>
+        <p>داده‌های کاربران برای ما بسیار ارزشمند است و با بالاترین استانداردهای امنیتی محافظت می‌شود.</p>
+      </div>
+
+      <div class="value-card">
+        <h3>پشتیبانی واقعی</h3>
+        <p>تیم پشتیبانی ما همیشه در دسترس است تا مطمئن شویم تجربه شما از کار با نرم‌افزار همیشه عالی باشد.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© ۲۰۲۵ تیم نرم‌افزار حسابداری و انبارداری. تمامی حقوق محفوظ است.</p>
+    <p><a href="#">تماس با ما</a> | <a href="#">درباره محصول</a> | <a href="#">قوانین و حریم خصوصی</a></p>
+  </footer>
+</body>
+</html>
