@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>تیم ما | نرم‌افزار حسابداری و انبارداری</title>
+  <title>تیم ما | معرفی شرکت و خدمات</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&display=swap');
     * {
@@ -23,17 +23,19 @@
       background: linear-gradient(135deg, #2563eb, #3b82f6);
       color: white;
       text-align: center;
-      padding: 80px 20px;
+      padding: 90px 20px;
     }
 
     header h1 {
-      font-size: 2.5rem;
+      font-size: 2.6rem;
       margin-bottom: 15px;
     }
 
     header p {
       font-size: 1.2rem;
       opacity: 0.9;
+      max-width: 700px;
+      margin: 0 auto;
     }
 
     section {
@@ -42,22 +44,59 @@
       padding: 0 20px;
     }
 
-    .intro {
+    .intro, .services, .portfolio, .strengths, .values {
       text-align: center;
-      margin-bottom: 60px;
+      margin-bottom: 80px;
     }
 
-    .intro h2 {
+    h2.section-title {
       font-size: 2rem;
       color: #1e3a8a;
+      margin-bottom: 20px;
+    }
+
+    p.section-subtitle {
+      color: #555;
+      font-size: 1.1rem;
+      margin-bottom: 40px;
+    }
+
+    /* خدمات */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .service {
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      padding: 30px;
+      transition: transform 0.3s ease;
+    }
+
+    .service:hover {
+      transform: translateY(-6px);
+    }
+
+    .service img {
+      width: 60px;
+      height: 60px;
       margin-bottom: 15px;
     }
 
-    .intro p {
-      color: #555;
-      font-size: 1.1rem;
+    .service h3 {
+      color: #2563eb;
+      margin-bottom: 10px;
     }
 
+    .service p {
+      color: #444;
+      font-size: 0.95rem;
+    }
+
+    /* تیم */
     .team {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -104,17 +143,79 @@
       color: #444;
     }
 
-    .values {
-      margin-top: 100px;
-      text-align: center;
+    /* نمونه‌کارها */
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
     }
 
-    .values h2 {
+    .project {
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .project:hover {
+      transform: translateY(-6px);
+    }
+
+    .project img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .project-info {
+      padding: 20px;
+      text-align: right;
+    }
+
+    .project-info h3 {
       color: #1e3a8a;
-      margin-bottom: 25px;
-      font-size: 2rem;
+      margin-bottom: 8px;
     }
 
+    .project-info p {
+      color: #555;
+      font-size: 0.95rem;
+    }
+
+    /* نقاط قوت */
+    .strengths-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      align-items: start;
+    }
+
+    .strength {
+      background: white;
+      padding: 25px;
+      border-radius: 16px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease;
+    }
+
+    .strength:hover {
+      transform: translateY(-4px);
+    }
+
+    .strength img {
+      width: 70px;
+      height: 70px;
+      margin-bottom: 15px;
+    }
+
+    .strength h3 {
+      color: #2563eb;
+      margin-bottom: 10px;
+    }
+
+    /* ارزش‌ها */
     .values-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -163,57 +264,97 @@
 <body>
   <header>
     <h1>تیم ما</h1>
-    <p>ما گروهی از طراحان، برنامه‌نویسان و پشتیبان‌های مشتاقیم که با هدف ساده‌سازی مدیریت مالی کسب‌وکارها کنار هم جمع شدیم.</p>
+    <p>ما تیمی هستیم از توسعه‌دهندگان، طراحان و پشتیبان‌های خلاق که مأموریت‌مان ساده‌سازی مدیریت مالی و انبارداری برای کسب‌وکارهای کوچک است.</p>
   </header>
 
   <section class="intro">
-    <h2>ما چه کسانی هستیم؟</h2>
-    <p>تیم ما متشکل از افرادی با تخصص‌های متنوع در زمینه طراحی تجربه کاربری، توسعه نرم‌افزار، پشتیبانی مشتریان و مدیریت محصول است. باور داریم فناوری باید ساده، قابل‌اعتماد و در خدمت رشد کسب‌وکارهای کوچک باشد.</p>
+    <h2 class="section-title">درباره شرکت</h2>
+    <p class="section-subtitle">شرکت ما با تمرکز بر فناوری‌های تحت وب و طراحی تجربه کاربری مدرن، ابزارهایی می‌سازد که کار مدیریت را ساده‌تر و سریع‌تر می‌کند. مأموریت ما رشد و توانمندسازی فروشگاه‌های آنلاین و کسب‌وکارهای کوچک است.</p>
   </section>
 
-  <section class="team">
-    <div class="member">
-      <img src="https://via.placeholder.com/110" alt="عضو تیم">
-      <h3>محمد رضایی</h3>
-      <span>مدیر فنی (CTO)</span>
-      <p>توسعه‌دهنده ارشد وب و طراح ساختار نرم‌افزار با بیش از ۸ سال تجربه در سیستم‌های تحت وب.</p>
+  <section class="services">
+    <h2 class="section-title">خدمات ما</h2>
+    <p class="section-subtitle">ما مجموعه‌ای از خدمات نرم‌افزاری و پشتیبانی را ارائه می‌دهیم تا کسب‌وکار شما هوشمندتر و کارآمدتر عمل کند.</p>
+    <div class="services-grid">
+      <div class="service">
+        <img src="https://cdn-icons-png.flaticon.com/512/4712/4712027.png" alt="خدمات نرم‌افزار">
+        <h3>توسعه نرم‌افزار تحت وب</h3>
+        <p>طراحی و پیاده‌سازی نرم‌افزارهای اختصاصی حسابداری و مدیریت انبار بر اساس نیاز هر مشتری.</p>
+      </div>
+      <div class="service">
+        <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="پشتیبانی">
+        <h3>پشتیبانی و نگهداری</h3>
+        <p>پشتیبانی کامل از نرم‌افزار، رفع مشکلات فنی و ارائه به‌روزرسانی‌های امنیتی به‌صورت منظم.</p>
+      </div>
+      <div class="service">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135684.png" alt="مشاوره">
+        <h3>مشاوره مالی و نرم‌افزاری</h3>
+        <p>ارائه راهکارهای نرم‌افزاری برای بهینه‌سازی فرآیندهای مالی و مدیریت فروشگاه‌ها.</p>
+      </div>
     </div>
+  </section>
 
-    <div class="member">
-      <img src="https://via.placeholder.com/110" alt="عضو تیم">
-      <h3>سارا نادری</h3>
-      <span>طراح تجربه کاربری (UX/UI)</span>
-      <p>طراح رابط کاربری با تمرکز بر سادگی و تجربه کاربر، عاشق ساختن محیط‌های نرم‌افزاری کاربردی و دل‌پذیر.</p>
+  <section class="portfolio">
+    <h2 class="section-title">نمونه‌کارهای ما</h2>
+    <p class="section-subtitle">برخی از پروژه‌هایی که با افتخار برای مشتریان خود اجرا کرده‌ایم:</p>
+    <div class="portfolio-grid">
+      <div class="project">
+        <img src="https://via.placeholder.com/400x200" alt="نمونه کار">
+        <div class="project-info">
+          <h3>سیستم حسابداری فروشگاه آوین</h3>
+          <p>سامانه تحت وب برای ثبت تراکنش‌ها و گزارش‌های مالی با طراحی ساده و کاربردی.</p>
+        </div>
+      </div>
+      <div class="project">
+        <img src="https://via.placeholder.com/400x200" alt="نمونه کار">
+        <div class="project-info">
+          <h3>نرم‌افزار مدیریت انبار دیجی‌تک</h3>
+          <p>مدیریت چند انبار، کنترل موجودی و گزارش‌گیری لحظه‌ای برای فروشگاه تجهیزات الکترونیکی.</p>
+        </div>
+      </div>
+      <div class="project">
+        <img src="https://via.placeholder.com/400x200" alt="نمونه کار">
+        <div class="project-info">
+          <h3>پنل پیامک تبلیغاتی آنلاین</h3>
+          <p>سیستم ارسال پیامک گروهی برای مشتریان فروشگاه با امکان زمان‌بندی و فیلتر هدفمند.</p>
+        </div>
+      </div>
     </div>
+  </section>
 
-    <div class="member">
-      <img src="https://via.placeholder.com/110" alt="عضو تیم">
-      <h3>احمد قاسمی</h3>
-      <span>مدیر محصول</span>
-      <p>برنامه‌ریز محصول و مسئول ارتباط بین تیم توسعه و نیازهای کاربران، برای خلق تجربه‌ای بهتر و مؤثرتر.</p>
-    </div>
-
-    <div class="member">
-      <img src="https://via.placeholder.com/110" alt="عضو تیم">
-      <h3>نگار موسوی</h3>
-      <span>پشتیبان مشتریان</span>
-      <p>با دقت و حوصله پاسخگوی کاربران است تا هیچ سوال یا مشکلی بی‌پاسخ نماند.</p>
+  <section class="strengths">
+    <h2 class="section-title">نقاط قوت ما</h2>
+    <p class="section-subtitle">سه ویژگی کلیدی که باعث تمایز ما از دیگران شده است:</p>
+    <div class="strengths-grid">
+      <div class="strength">
+        <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="پشتیبانی قوی">
+        <h3>پشتیبانی واقعی</h3>
+        <p>تیم پشتیبانی همیشه آماده پاسخگویی به سوالات و مشکلات شماست تا هیچ کاری متوقف نشود.</p>
+      </div>
+      <div class="strength">
+        <img src="https://cdn-icons-png.flaticon.com/512/609/609361.png" alt="نوآوری">
+        <h3>نوآوری و خلاقیت</h3>
+        <p>ما همیشه در حال توسعه ویژگی‌های جدید و کاربردی هستیم تا تجربه کاربری بهتری ارائه دهیم.</p>
+      </div>
+      <div class="strength">
+        <img src="https://cdn-icons-png.flaticon.com/512/599/599502.png" alt="امنیت بالا">
+        <h3>امنیت داده‌ها</h3>
+        <p>تمام اطلاعات مشتریان روی سرورهای امن ذخیره و به‌صورت خودکار پشتیبان‌گیری می‌شود.</p>
+      </div>
     </div>
   </section>
 
   <section class="values">
-    <h2>ارزش‌های ما</h2>
+    <h2 class="section-title">ارزش‌های ما</h2>
     <div class="values-grid">
       <div class="value-card">
         <h3>سادگی</h3>
         <p>ما باور داریم ابزار خوب باید ساده باشد تا همه بتوانند از آن استفاده کنند، بدون پیچیدگی و آموزش طولانی.</p>
       </div>
-
       <div class="value-card">
         <h3>اعتماد و امنیت</h3>
         <p>داده‌های کاربران برای ما بسیار ارزشمند است و با بالاترین استانداردهای امنیتی محافظت می‌شود.</p>
       </div>
-
       <div class="value-card">
         <h3>پشتیبانی واقعی</h3>
         <p>تیم پشتیبانی ما همیشه در دسترس است تا مطمئن شویم تجربه شما از کار با نرم‌افزار همیشه عالی باشد.</p>
@@ -222,7 +363,7 @@
   </section>
 
   <footer>
-    <p>© ۲۰۲۵ تیم نرم‌افزار حسابداری و انبارداری. تمامی حقوق محفوظ است.</p>
+    <p>© ۲۰۲۵ شرکت نرم‌افزار حسابداری و انبارداری. تمامی حقوق محفوظ است.</p>
     <p><a href="#">تماس با ما</a> | <a href="#">درباره محصول</a> | <a href="#">قوانین و حریم خصوصی</a></p>
   </footer>
 </body>
